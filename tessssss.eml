@@ -1,0 +1,1060 @@
+Delivered-To: fariddihannahdi@mail.ugm.ac.id
+Received: by 2002:a05:6f02:1f:b0:10c:9bf6:fccc with SMTP id 31csp813621rcj;
+        Thu, 27 Nov 2025 05:53:49 -0800 (PST)
+X-Google-Smtp-Source: AGHT+IFIlvMjl2VtQsPF4YpMYRXhuDIYKHF0pZn1LX5F4Ar/MgufuM5YH2F/gqSDOmwXTAXW5cAW
+X-Received: by 2002:a05:6a20:1585:b0:35d:e4b2:b394 with SMTP id adf61e73a8af0-3637e0df425mr13242271637.59.1764251628750;
+        Thu, 27 Nov 2025 05:53:48 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1764251628; cv=none;
+        d=google.com; s=arc-20240605;
+        b=eTB1BPnr+WawPAfnpbyKK0Orcj46ilOxB90l9wbc7mL+yzOVzreIJivkPydDglmnlJ
+         pq4ETL/aO7hxSzdPMtXypJSIPpoPxoxweDDURCHTl2p+HhN8uF5zzzFRTqt2XT4EpbR5
+         rILLEzI3e2iRPYuqQ/c9Dq1y6BB60cQfMRejt7ncXMMyr1GBN9pXTjKBoIK/iQNg+WLw
+         h0687kL/w+zOv09QoyyeObA7al2D8sw8pwu5QbNRbYwySCO8aiKhbIiVVBo+UF5M2ATy
+         kJoxYyBNcHsgyrZEI0RGTJIAqH1MXTx7Tl8w1Yi5QfwzEG8j70w8wXwDXVClmsTkMnsy
+         9UVQ==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=date:message-id:subject:to:from:mime-version:dkim-signature;
+        bh=vkFm7pa9rjp/nej2dXjCwoKmb8kCVgCZ2K9S+uIsAjE=;
+        fh=wgALlEvU5NOh3B7xUXc3oqtCJvITkCahW4ZiFSNmPk0=;
+        b=Mt1F+zH/nX0xML0PgPe0yyd/r1lYMESK/QbuXI93T9KoWx/fVgASOuqgHI3H0mJ+mo
+         zs7hrNy0K7x/A6eG1iGYZj9RkEmIGFIWxCbc/M4bqwIz/FUhGVLjsogv0dz9+cNT2Psn
+         04rmHIKFy9XdB8FyxXbfKDqnJQlm6iRxLeEgqp8Uj82VvY/9Fh5uV4o1FjN6MgWvPBGh
+         7JsPb5odCQCgyy6l33OQp2nA7Ch4MdGx/aQ7E4d2z/o8yg0RRkDEA0BWJCX+gw8awWff
+         jzWzruMzOdwxLmAyuuIK3dXivc22G6+p6aMRhp2AwT2+dUvpHBBWqJHXXnf2k+DTiO6X
+         hHMw==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@kisahrajaampat.com header.s=hostingermail-a header.b=qIr2WpH2;
+       spf=pass (google.com: domain of sponsorship@kisahrajaampat.com designates 23.83.222.60 as permitted sender) smtp.mailfrom=sponsorship@kisahrajaampat.com;
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=kisahrajaampat.com
+Return-Path: <sponsorship@kisahrajaampat.com>
+Received: from flamingo.ash.relay.mailchannels.net (flamingo.ash.relay.mailchannels.net. [23.83.222.60])
+        by mx.google.com with ESMTPS id 41be03b00d2f7-be508cf35f5si770044a12.996.2025.11.27.05.53.47
+        for <fariddihannahdi@mail.ugm.ac.id>
+        (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256);
+        Thu, 27 Nov 2025 05:53:48 -0800 (PST)
+Received-SPF: pass (google.com: domain of sponsorship@kisahrajaampat.com designates 23.83.222.60 as permitted sender) client-ip=23.83.222.60;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@kisahrajaampat.com header.s=hostingermail-a header.b=qIr2WpH2;
+       spf=pass (google.com: domain of sponsorship@kisahrajaampat.com designates 23.83.222.60 as permitted sender) smtp.mailfrom=sponsorship@kisahrajaampat.com;
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=kisahrajaampat.com
+X-Sender-Id: hostingeremail|x-authuser|sponsorship@kisahrajaampat.com
+Received: from relay.mailchannels.net (localhost [127.0.0.1])
+	by relay.mailchannels.net (Postfix) with ESMTP id C91FA561699
+	for <fariddihannahdi@mail.ugm.ac.id>; Thu, 27 Nov 2025 13:53:46 +0000 (UTC)
+Received: from fr-int-smtpout26.hostinger.io (trex-green-8.trex.outbound.svc.cluster.local [100.97.197.6])
+	(Authenticated sender: hostingeremail)
+	by relay.mailchannels.net (Postfix) with ESMTPA id E0B9B561036
+	for <fariddihannahdi@mail.ugm.ac.id>; Thu, 27 Nov 2025 13:53:24 +0000 (UTC)
+X-Sender-Id: hostingeremail|x-authuser|sponsorship@kisahrajaampat.com
+X-MC-Relay: Neutral
+X-MailChannels-SenderId:
+ hostingeremail|x-authuser|sponsorship@kisahrajaampat.com
+X-MailChannels-Auth-Id: hostingeremail
+X-Decisive-Tasty: 35bbdbe15a38c75b_1764251625419_276628408
+X-MC-Loop-Signature: 1764251625419:1858274511
+X-MC-Ingress-Time: 1764251625419
+Received: from fr-int-smtpout26.hostinger.io (fr-int-smtpout26.hostinger.io
+ [148.222.54.11])
+	(using TLSv1.3 with cipher TLS_AES_256_GCM_SHA384)
+	by 100.97.197.6 (trex/7.1.3);
+	Thu, 27 Nov 2025 13:53:45 +0000
+Received: from mail.hostinger.com (17.131.242.35.bc.googleusercontent.com [182.13.101.232])
+	(Authenticated sender: sponsorship@kisahrajaampat.com)
+	by smtp.hostinger.com (smtp.hostinger.com) with SMTP id 4dHHvR0lv2z1xnM
+	for <fariddihannahdi@mail.ugm.ac.id>; Thu, 27 Nov 2025 13:53:23 +0000 (UTC)
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=kisahrajaampat.com;
+	s=hostingermail-a; t=1764251603;
+	h=from:from:reply-to:subject:subject:date:date:message-id:message-id:
+	 to:to:cc:mime-version:mime-version:content-type:content-type;
+	bh=vkFm7pa9rjp/nej2dXjCwoKmb8kCVgCZ2K9S+uIsAjE=;
+	b=qIr2WpH2e0dcxLwVYoXmtwy9g//9utzubDRgbK8xWoptVj0Js3mjDUu8HropMucsFXaol+
+	673VmGz0qFvxKHjcYrkKDcpWIh0+2F07shgGYX2cY2iQBM8rvjpM5EfYe1P6aR2wUa8nFu
+	O+nTxhWUTKhb98QVDlj2Ta0uzW81riDBQGy69gJq0f/peODJi1h2AlZPJmvBURMMI3mG0f
+	qec2V19NibdGIQEIyN6jdlgyEcFfo4Na9LfgK2vLMKcIGxjO1jlsWqGVcKVEBCc7BejJVX
+	lEx3KURaIxGYAoS/kc2I9/KnvFJHlgo4Eqz0w9qhxpPf3JZAkD6akM8J4DSisQ==
+MIME-Version: 1.0
+From: "Sponsorship Dept. KKN-PPM UGM Raja Ampat Berkisah"
+ <sponsorship@kisahrajaampat.com>
+To: fariddihannahdi@mail.ugm.ac.id
+Subject: tessssss
+Message-ID: <be73bef26a4737101f321e185c1268e2@kisahrajaampat.com>
+X-Sender: sponsorship@kisahrajaampat.com
+Content-Type: multipart/alternative;
+ boundary="=_4b9ccb0fe3c5c2b0a8b44d7655192fb3"
+Date: Thu, 27 Nov 2025 13:53:23 +0000 (UTC)
+X-CM-Envelope: MS4xfPJiffxKdmCz61+9uoq8D6+OaykQ48/M1FwbCcXDrgo36Z1+yW9GgOOuNmpP8niOEmwXIfIW23liOADkIzc9qZFfBy1Wyal+AqF/oejauWGN2qIiqtud N3q52RT9SffwkaQ5BYlrwtnFrvgn49WgEJglR7FSnptM7JvsA/89oz9FpSxxLqZsHivZ9eSiQWMs3M1kb0tYHNrHx8TUeKuGEsLvxbh9CzqvhAT8oExKqDQc
+X-CM-Analysis: v=2.4 cv=NuiDcNdJ c=1 sm=1 tr=0 ts=692857d3 a=FVzO+XNKQ+NSYRrKwaEn5w==:117 a=FVzO+XNKQ+NSYRrKwaEn5w==:17 a=tEJ4tk3gAAAA:20 a=OeVcSXI4AAAA:20 a=BkpHzsgbAAAA:8 a=jU4qhlNgAAAA:8 a=ijy9akjxAAAA:20 a=r_Jl-SsSZQltWm6aMtwA:9 a=3ZKOabzyN94A:10 a=QEXdDO2ut3YA:10 a=-FEs8UIgK8oA:10 a=fys2sDa9AAAA:8 a=lDvpEZ1jAAAA:20 a=FkeQECKAAAAA:8 a=DajeNaKOAAAA:8 a=e4ghVlvlAAAA:8 a=pGLkceISAAAA:8 a=1XWaLZrsAAAA:8 a=BBMI1r2S5QihgIBnNUEA:9 a=1csgKb1Y5H2YLNORM/oK/lCEk10=:19 a=FLI3wXuTJg0gYZbRPY11mQZim7Q=:19 a=f8BEGoPMqVQdeSEE:21 a=_W_S_7VecoQA:10 a=lqcHg5cX4UMA:10 a=KoF60BitGNaSq0S1IOJe:22 a=7YpECbvlQQReuXKdpsOb:22 a=n1D_aYgZJEVjtu_gZKkJ:22 a=XiwllvuFJ535fKWvsAh_:22 a=4xixrdoDjWaj6PZ6pOK8:22 a=J_rtTzj1DCuM_5aQY0f7:22 a=bA3UWDv6hWIuX7UZL3qL:22
+X-AuthUser: sponsorship@kisahrajaampat.com
+
+--=_4b9ccb0fe3c5c2b0a8b44d7655192fb3
+Content-Transfer-Encoding: 8bit
+Content-Type: text/plain; charset=UTF-8;
+ format=flowed
+
+ 
+ 
+
+ 
+ 
+
+ 
+
+PERMOHONAN KERJA SAMA
+
+KKN PPM UGM SABA MORTARA
+
+Selamat pagi Pak/Bu Pimpinan PT Arnott's Indonesia
+
+Perkenalkan, kami dari tim KKN PPM UGM Saba Mortara.
+
+Tim kami akan menjalankan program KKN di Desa Bungitimbe dan Tokonanaka, 
+Morowali Utara yang berkolaborasi dengan Pemerintah daerah.. dengan tema 
+"Optimalisasi Pengelolaan Lingkungan, Ketahanan Bencana, dan 
+Pengembangan Pariwisata Berkelanjutan Berbasis Pemberdayaan Masyarakat 
+di Morowali Utara". Kami melihat bahwa PT Arnott's Indonesia memiliki 
+kegiatan sosial yang sejalan dengan program kami, sehingga kami berniat 
+mengajak PT Arnott's Indonesia untuk turut serta dalam mendukung 
+kegiatan ini melalui kerja sama sponsorship.
+
+Berikut proposal partnership yang menjelaskan lebih detail mengenai 
+program kami dan manfaat yang dapat diperoleh mitra sponsor.
+
+ 
+
+ 
+
+Surat Pengantar Partnership [1]
+
+Proposal Partnership [2]
+
+TEMA
+
+"Optimalisasi Pengelolaan Lingkungan, Ketahanan Bencana, dan 
+Pengembangan Pariwisata Berkelanjutan Berbasis Pemberdayaan Masyarakat 
+di Morowali Utara"
+
+ 
+
+ 
+
+PROGRAM UNGGULAN KAMI
+
+Program kami berfokus pada pengelolaan lingkungan berkelanjutan, 
+peningkatan ketahanan masyarakat, pengembangan pariwisata berbasis 
+komunitas, penguatan SDM, dan penyelenggaraan Festival Salai Baula 
+Tokonanaka.
+
+ 
+
+PENGELOLAAN LIMBAH MASYARAKAT
+
+Mendorong partisipasi masyarakat dalam pengelolaan limbah secara 
+berkelanjutanmelalui tiga tahap utama yaitu "Pembuatan Instalasi Rumah 
+Maggot" untuk mengolah sampah organik rumah tangga, "Pembuatan Instalasi 
+Biopori" untuk meningkatkan resapan air sekaligus sebagai tempat 
+pembuangan sampah organik dalam skala kecil,, "Pembuatan Paving Block" 
+sebagai bentuk daur ulang sampah anorganik, khususnya sampah plastik 
+sehingga menghasilkan suatu produk yang bermanfaat.
+
+  Pelatihan Pertolongan Pertama
+serta Pengobatan Darurat Desa
+
+Program ini mencakup pengajaran teknik pertolongan pertama yang meliputi 
+penanganan luka, pendarahan, patah tulang, luka bakar, dan tindakan awal 
+pada kondisi medis darurat seperti serangan jantung atau sesak napas. 
+Selain itu, diajarkan tentang cara merawat pasien gawat darurat sebelum 
+mendapatkan pertolongan medis lebih lanjut.
+
+  Gerakan Lokal Olah Ragam
+Pangan Morowali utara
+
+Program ini mengajarkan teknik pengolahan komoditas pertanian dan 
+perikanan untuk meningkatkan nilai tambah dan daya saing. Kegiatannya 
+meliputi sosialisasi, pelatihan produksi, dan pemasaran produk olahan 
+ikan dan komoditas pertanian. Peserta belajar pengolahan higienis, 
+pengemasan menarik, dan strategi pemasaran. Program ini juga mendukung 
+ketahanan pangan serta membuka peluang usaha bagi nelayan, pembudidaya 
+ikan, dan petani.
+
+TOURISM RANGERS
+
+Pelatihan dan pembentukan komunitas pengelola wisata desa yang 
+profesional dan berdaya saing. Program ini bertujuan untuk membekali 
+masyarakat dengan keterampilan dasar dalam pengelolaan destinasi wisata, 
+pelayanan wisatawan, pemasaran digital, serta pelestarian budaya dan 
+lingkungan. Melalui serangkaian pelatihan, simulasi, dan praktik 
+langsung, peserta akan dipersiapkan menjadi pemandu wisata yang kompeten 
+serta pengelola destinasi yang inovatif.
+
+ 
+
+TERIMA KASIH ATAS PERHATIAN DAN KESEMPATANNYA
+
+Kami berharap dapat bekerja sama dengan  PT Arnott's Indonesia dalam 
+mendukung kegiatan sosial dan pengembangan masyarakat.
+
+ 
+
+KOLABORASI ANTARA :
+
+  		 [3]
+
+  		 [4]
+  		 [5]
+
+Bulaksumur, Caturtunggal, Kec. Depok, Kabupaten Sleman, Daerah Istimewa 
+Yogyakarta 55281
+
+
+
+Links:
+------
+[1] 
+https://drive.google.com/file/d/1mGDPynrcfftTKpcZRL2uYdxIeUr6anJj/view?usp=sharing
+[2] 
+https://drive.google.com/file/d/1XI6fH-NkGGuwTmT0nd-DkEtVkvlBRyZM/view?usp=drive_link
+[3] https://www.instagram.com/saba.mortara?igsh=NGJ1dWlpenJrM2J3
+[4] https://www.linkedin.com/in/kkn-morowali-utara-ab7bb5351/
+[5] https://wa.me/628882038727
+--=_4b9ccb0fe3c5c2b0a8b44d7655192fb3
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset=UTF-8
+
+<html><head><meta http-equiv=3D"Content-Type" content=3D"text/html; charset=
+=3DUTF-8" /></head><body style=3D'font-size: 10pt; font-family: Verdana,Gen=
+eva,sans-serif'>
+<table style=3D"color: #222222; font-size: small; font-family: Arial, Helve=
+tica, sans-serif; background-color: #f9fdf5;" role=3D"presentation" border=
+=3D"0" width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" align=3D"center">
+<tbody>
+<tr>
+<td>
+<table style=3D"background-color: #eafaff;" role=3D"presentation" border=3D=
+"0" width=3D"755" cellspacing=3D"0" cellpadding=3D"0" align=3D"center">
+<tbody>
+<tr>
+<td width=3D"100%">
+<table role=3D"presentation" border=3D"0" width=3D"100%" cellspacing=3D"0" =
+cellpadding=3D"5">
+<tbody>
+<tr>
+<td>
+<div align=3D"center">
+<div><img class=3D"CToWUd" title=3D"Logo Dark" src=3D"https://ci3.googleuse=
+rcontent.com/meips/ADKq_NZKlh9vfFvTZ7tEZtUiBBHrQGlSKozON-Vb0JNp5tewvXNrkIj1=
+SuzRawuSQtCL5H-rC7W5Fl6EFNY60jfaYJfE46OJ6pg-fB_6YogvHSJQTQ2WT0HO8Zt8VSG1NKo=
+Qerl2WkCOO7_bfA5KDliYZJQEaF0SfbOAZVHT0Ag=3Ds0-d-e1-ft#https://62a3f620b9.im=
+gdist.com/pub/bfra/fd6pykn1/iog/blv/8ht/Group_8984-removebg-preview%20%281%=
+29.png" alt=3D"Logo Dark" width=3D"188.75" height=3D"auto" data-bit=3D"iit"=
+ /></div>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<table style=3D"color: #222222; font-size: small; font-family: Arial, Helve=
+tica, sans-serif; background-color: #f9fdf5;" role=3D"presentation" border=
+=3D"0" width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" align=3D"center">
+<tbody>
+<tr>
+<td>
+<table role=3D"presentation" border=3D"0" width=3D"755" cellspacing=3D"0" c=
+ellpadding=3D"0" align=3D"center">
+<tbody>
+<tr>
+<td width=3D"100%">
+<div style=3D"font-size: 1px;">=E2=80=8A</div>
+<div style=3D"font-size: 1px;">=E2=80=8A</div>
+<table role=3D"presentation" border=3D"0" width=3D"100%" cellspacing=3D"0" =
+cellpadding=3D"0">
+<tbody>
+<tr>
+<td>
+<div style=3D"color: #f9fdf5; font-size: 60px; font-family: Georgia, Times,=
+ 'Times New Roman', serif; font-weight: bold;">&nbsp;</div>
+</td>
+</tr>
+</tbody>
+</table>
+<div style=3D"font-size: 1px;">=E2=80=8A</div>
+<div style=3D"font-size: 1px;">=E2=80=8A</div>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<table style=3D"color: #222222; font-size: small; font-family: Arial, Helve=
+tica, sans-serif; background-color: #f9fdf5;" role=3D"presentation" border=
+=3D"0" width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" align=3D"center">
+<tbody>
+<tr>
+<td>
+<table style=3D"background-color: #eafaff;" role=3D"presentation" border=3D=
+"0" width=3D"755" cellspacing=3D"0" cellpadding=3D"0" align=3D"center">
+<tbody>
+<tr>
+<td width=3D"16.666666666666668%">
+<div style=3D"font-size: 1px;">=E2=80=8A</div>
+</td>
+<td width=3D"66.66666666666667%">
+<table role=3D"presentation" border=3D"0" width=3D"100%" cellspacing=3D"0" =
+cellpadding=3D"0">
+<tbody>
+<tr>
+<td>
+<h2 style=3D"color: #003851; font-size: 30px; font-family: Bitter, Georgia,=
+ Times, 'Times New Roman', serif;"><span>Permohonan Kerja Sama&nbsp;</span>=
+</h2>
+</td>
+</tr>
+</tbody>
+</table>
+<table role=3D"presentation" border=3D"0" width=3D"100%" cellspacing=3D"0" =
+cellpadding=3D"0">
+<tbody>
+<tr>
+<td>
+<h2 style=3D"color: #125265; font-size: 25px; font-family: Bitter, Georgia,=
+ Times, 'Times New Roman', serif;"><span>KKN PPM UGM Saba Mortara</span></h=
+2>
+</td>
+</tr>
+</tbody>
+</table>
+<table role=3D"presentation" border=3D"0" width=3D"100%" cellspacing=3D"0" =
+cellpadding=3D"0">
+<tbody>
+<tr>
+<td>
+<div style=3D"font-size: 15px;">
+<p><span style=3D"font-family: Georgia, Times, Times New Roman, serif;">Sel=
+amat pagi Pak/Bu Pimpinan&nbsp;</span><span style=3D"font-size: 10pt;"><spa=
+n style=3D"font-family: georgia, serif;">PT Arnott's Indonesia</span></span=
+></p>
+<p style=3D"font-family: Georgia, Times, 'Times New Roman', serif;">Perkena=
+lkan, kami dari tim KKN PPM UGM Saba Mortara.&nbsp;</p>
+<p><span style=3D"font-family: Georgia, Times, 'Times New Roman', serif;">T=
+im kami akan menjalankan program KKN di Desa Bungitimbe dan Tokonanaka, Mor=
+owali Utara yang berkolaborasi dengan Pemerintah daerah.. dengan tema&nbsp;=
+<strong>"Optimalisasi Pengelolaan Lingkungan, Ketahanan Bencana, dan Pengem=
+bangan Pariwisata Berkelanjutan Berbasis Pemberdayaan Masyarakat di Morowal=
+i Utara".</strong>&nbsp;Kami melihat bahwa&nbsp;</span><span style=3D"font-=
+family: georgia, serif;"><span style=3D"font-size: 10pt;">PT Arnott's Indon=
+esia</span>&nbsp;</span><span style=3D"font-family: Georgia, Times, Times N=
+ew Roman, serif;">memiliki kegiatan sosial yang sejalan dengan program kami=
+, sehingga kami berniat mengajak&nbsp;</span><span style=3D"font-size: 10pt=
+; font-family: Arial;">PT Arnott's Indonesia&nbsp;</span><span style=3D"fon=
+t-family: Georgia, Times, 'Times New Roman', serif;">untuk turut serta dala=
+m mendukung kegiatan ini melalui kerja sama sponsorship.&nbsp;&nbsp;</span>=
+</p>
+<p style=3D"font-family: Georgia, Times, 'Times New Roman', serif;">Berikut=
+ proposal partnership yang menjelaskan lebih detail mengenai program kami d=
+an manfaat yang dapat diperoleh mitra sponsor.&nbsp;</p>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+<td width=3D"16.666666666666668%">
+<div style=3D"font-size: 1px;">=E2=80=8A</div>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<table style=3D"color: #222222; font-size: small; font-family: Arial, Helve=
+tica, sans-serif; background-color: #f9fdf5;" role=3D"presentation" border=
+=3D"0" width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" align=3D"center">
+<tbody>
+<tr>
+<td>
+<table style=3D"background-color: #d9f1f8;" role=3D"presentation" border=3D=
+"0" width=3D"755" cellspacing=3D"0" cellpadding=3D"0" align=3D"center">
+<tbody>
+<tr>
+<td width=3D"16.666666666666668%">
+<div style=3D"font-size: 1px;">=E2=80=8A</div>
+</td>
+<td width=3D"66.66666666666667%">
+<table role=3D"presentation" border=3D"0" width=3D"100%" cellspacing=3D"0" =
+cellpadding=3D"10">
+<tbody>
+<tr>
+<td>
+<div align=3D"center"><a style=3D"color: #09405a;" href=3D"https://drive.go=
+ogle.com/file/d/1mGDPynrcfftTKpcZRL2uYdxIeUr6anJj/view?usp=3Dsharing" targe=
+t=3D"_blank" rel=3D"noopener" data-saferedirecturl=3D"https://www.google.co=
+m/url?q=3Dhttps://drive.google.com/file/d/1mGDPynrcfftTKpcZRL2uYdxIeUr6anJj=
+/view?usp%3Dsharing&amp;source=3Dgmail&amp;ust=3D1764337418153000&amp;usg=
+=3DAOvVaw2cOLHtvM7U5q3ZLf9xqP4J"><span style=3D"font-family: trebuchet ms, =
+sans-serif; font-size: large;"><strong>Surat Pengantar Partnership</strong>=
+</span></a></div>
+</td>
+</tr>
+</tbody>
+</table>
+<table role=3D"presentation" border=3D"0" width=3D"100%" cellspacing=3D"0" =
+cellpadding=3D"10">
+<tbody>
+<tr>
+<td>
+<div align=3D"center"><a style=3D"color: #09405a;" href=3D"https://drive.go=
+ogle.com/file/d/1XI6fH-NkGGuwTmT0nd-DkEtVkvlBRyZM/view?usp=3Ddrive_link" ta=
+rget=3D"_blank" rel=3D"noopener" data-saferedirecturl=3D"https://www.google=
+=2Ecom/url?q=3Dhttps://drive.google.com/file/d/1XI6fH-NkGGuwTmT0nd-DkEtVkvl=
+BRyZM/view?usp%3Ddrive_link&amp;source=3Dgmail&amp;ust=3D1764337418153000&a=
+mp;usg=3DAOvVaw1laKUota_dy1McR-2iSAwn"><span style=3D"font-family: trebuche=
+t ms, sans-serif; font-size: large;"><strong>Proposal Partnership</strong><=
+/span></a></div>
+</td>
+</tr>
+</tbody>
+</table>
+<table role=3D"presentation" border=3D"0" width=3D"100%" cellspacing=3D"0" =
+cellpadding=3D"0">
+<tbody>
+<tr>
+<td>
+<h2 style=3D"color: #003851; font-size: 32px; font-family: 'Roboto Slab', '=
+Times New Roman', serif;"><span>Tema</span></h2>
+</td>
+</tr>
+</tbody>
+</table>
+<table role=3D"presentation" border=3D"0" width=3D"100%" cellspacing=3D"0" =
+cellpadding=3D"0">
+<tbody>
+<tr>
+<td>
+<div style=3D"color: #09405a; font-size: 19px; font-family: 'Roboto Slab', =
+'Times New Roman', serif; font-weight: 800;">
+<p>"Optimalisasi Pengelolaan Lingkungan, Ketahanan Bencana, dan Pengembanga=
+n Pariwisata Berkelanjutan Berbasis Pemberdayaan Masyarakat di Morowali Uta=
+ra"</p>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+<td width=3D"16.666666666666668%">
+<div style=3D"font-size: 1px;">=E2=80=8A</div>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<table style=3D"color: #222222; font-size: small; font-family: Arial, Helve=
+tica, sans-serif; background-color: #f9fdf5;" role=3D"presentation" border=
+=3D"0" width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" align=3D"center">
+<tbody>
+<tr>
+<td>
+<table style=3D"background-color: #eafaff;" role=3D"presentation" border=3D=
+"0" width=3D"755" cellspacing=3D"0" cellpadding=3D"0" align=3D"center">
+<tbody>
+<tr>
+<td width=3D"16.666666666666668%">
+<div style=3D"font-size: 1px;">=E2=80=8A</div>
+</td>
+<td width=3D"66.66666666666667%">
+<table role=3D"presentation" border=3D"0" width=3D"100%" cellspacing=3D"0" =
+cellpadding=3D"0">
+<tbody>
+<tr>
+<td>
+<div align=3D"center">
+<div><img class=3D"CToWUd" title=3D"" src=3D"https://ci3.googleusercontent.=
+com/meips/ADKq_NaKUVhBcwnXOYJv1fqN5ccETLq1KLs4-OK_EXKpuEss4dPHIDg-1wqXgF3ZS=
+6FBveY4lg51Pmm4jVV-RnER-rPSmaL_MdApJM7P1GnOlXy_61VYnu1hqqMXxKY25DYsB-HTLw=
+=3Ds0-d-e1-ft#https://d1oco4z2z1fhwp.cloudfront.net/templates/default/6766/=
+icon-plant-1.png" alt=3D"" width=3D"58" height=3D"auto" data-bit=3D"iit" />=
+</div>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+<table role=3D"presentation" border=3D"0" width=3D"100%" cellspacing=3D"0" =
+cellpadding=3D"0">
+<tbody>
+<tr>
+<td>
+<h2 style=3D"color: #09405a; font-size: 32px; font-family: Bitter, Georgia,=
+ Times, 'Times New Roman', serif;"><span>Program Unggulan Kami</span></h2>
+</td>
+</tr>
+</tbody>
+</table>
+<table role=3D"presentation" border=3D"0" width=3D"100%" cellspacing=3D"0" =
+cellpadding=3D"0">
+<tbody>
+<tr>
+<td>
+<div style=3D"color: #0e0b0b; font-size: 14px; font-family: Bitter, Georgia=
+, Times, 'Times New Roman', serif;">
+<p>Program kami berfokus pada pengelolaan lingkungan berkelanjutan, peningk=
+atan ketahanan masyarakat, pengembangan pariwisata berbasis komunitas, peng=
+uatan SDM, dan penyelenggaraan Festival Salai Baula Tokonanaka.</p>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+<td width=3D"16.666666666666668%">
+<div style=3D"font-size: 1px;">=E2=80=8A</div>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<table style=3D"color: #222222; font-size: small; font-family: Arial, Helve=
+tica, sans-serif; background-color: #f9fdf5;" role=3D"presentation" border=
+=3D"0" width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" align=3D"center">
+<tbody>
+<tr>
+<td>
+<table style=3D"background-color: #eafaff;" role=3D"presentation" border=3D=
+"0" width=3D"755" cellspacing=3D"0" cellpadding=3D"0" align=3D"center">
+<tbody>
+<tr>
+<td width=3D"33.333333333333336%">
+<table role=3D"presentation" border=3D"0" width=3D"100%" cellspacing=3D"0" =
+cellpadding=3D"0">
+<tbody>
+<tr>
+<td>
+<div align=3D"center">
+<div><img class=3D"CToWUd a6T" tabindex=3D"0" title=3D"Plant season Image" =
+src=3D"https://ci3.googleusercontent.com/meips/ADKq_NaOPDkEWNfOHpkxmi_U2E2G=
+HuZU9ITfEs8RoVvJWFPDMPNLaahqRFIgLGV0Peui8jGvsuoQ0lssm7DirMQNLvz3d1DGzp4yVXB=
+YdotL9yIi8Xe1wPHOlQh8gcJT5-xSW9ZxwcVZZzIh02VI=3Ds0-d-e1-ft#https://62a3f620=
+b9.imgdist.com/pub/bfra/fd6pykn1/83y/b1m/bn3/Fix-removebg-preview.png" alt=
+=3D"Plant season Image" width=3D"213.917" height=3D"auto" data-bit=3D"iit" =
+/></div>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+<td width=3D"66.66666666666667%">
+<table role=3D"presentation" border=3D"0" width=3D"100%" cellspacing=3D"0" =
+cellpadding=3D"0">
+<tbody>
+<tr>
+<td>
+<h3 style=3D"color: #003851; font-size: 25px; font-family: Bitter, Georgia,=
+ Times, 'Times New Roman', serif;"><span>Pengelolaan Limbah Masyarakat</spa=
+n></h3>
+</td>
+</tr>
+</tbody>
+</table>
+<table role=3D"presentation" border=3D"0" width=3D"100%" cellspacing=3D"0" =
+cellpadding=3D"0">
+<tbody>
+<tr>
+<td>
+<div style=3D"font-size: 14px; font-family: Bitter, Georgia, Times, 'Times =
+New Roman', serif;">
+<p>Mendorong partisipasi masyarakat dalam pengelolaan limbah secara berkela=
+njutanmelalui tiga tahap utama yaitu "Pembuatan Instalasi Rumah Maggot" unt=
+uk mengolah sampah organik rumah tangga, "Pembuatan Instalasi Biopori" untu=
+k meningkatkan resapan air sekaligus sebagai tempat pembuangan sampah organ=
+ik dalam skala kecil,, "Pembuatan Paving Block" sebagai bentuk daur ulang s=
+ampah anorganik, khususnya sampah plastik sehingga menghasilkan suatu produ=
+k yang bermanfaat.</p>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<table style=3D"color: #222222; font-size: small; font-family: Arial, Helve=
+tica, sans-serif; background-color: #f9fdf5;" role=3D"presentation" border=
+=3D"0" width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" align=3D"center">
+<tbody>
+<tr>
+<td>
+<table style=3D"background-color: #eafaff;" role=3D"presentation" border=3D=
+"0" width=3D"755" cellspacing=3D"0" cellpadding=3D"0" align=3D"center">
+<tbody>
+<tr>
+<td width=3D"33.333333333333336%">
+<table role=3D"presentation" border=3D"0" width=3D"100%" cellspacing=3D"0" =
+cellpadding=3D"0">
+<tbody>
+<tr>
+<td>
+<div align=3D"center">
+<div><img class=3D"CToWUd a6T" tabindex=3D"0" title=3D"Plant season Image" =
+src=3D"https://ci3.googleusercontent.com/meips/ADKq_Nb17teFjfIx5BzbbrO2Y2ps=
+yUjSvR1smwwLWpjhO3RqbvWltL4xu4D62J2ERW0jurG-bb3s8JxI5VH1EstikhMhwkSEJBIAWZA=
+zvEICJcFL6Il9oiLEe4EKczE=3Ds0-d-e1-ft#https://62a3f620b9.imgdist.com/pub/bf=
+ra/fd6pykn1/bgr/33v/an8/p3k.jpeg" alt=3D"Plant season Image" width=3D"188.7=
+5" height=3D"auto" data-bit=3D"iit" /></div>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+<td width=3D"66.66666666666667%">
+<table role=3D"presentation" border=3D"0" width=3D"100%" cellspacing=3D"0" =
+cellpadding=3D"0">
+<tbody>
+<tr>
+<td>
+<h3 style=3D"color: #003851; font-size: 25px; font-family: Bitter, Georgia,=
+ Times, 'Times New Roman', serif;"><span>Pelatihan Pertolongan Pertama<br /=
+>serta Pengobatan Darurat Desa</span></h3>
+</td>
+</tr>
+</tbody>
+</table>
+<table role=3D"presentation" border=3D"0" width=3D"100%" cellspacing=3D"0" =
+cellpadding=3D"0">
+<tbody>
+<tr>
+<td>
+<div style=3D"font-size: 14px; font-family: Bitter, Georgia, Times, 'Times =
+New Roman', serif;">
+<p>Program ini mencakup pengajaran teknik pertolongan pertama yang meliputi=
+ penanganan luka, pendarahan, patah tulang, luka bakar, dan tindakan awal p=
+ada kondisi medis darurat seperti serangan jantung atau sesak napas. Selain=
+ itu, diajarkan tentang cara merawat pasien gawat darurat sebelum mendapatk=
+an pertolongan medis lebih lanjut.</p>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<table style=3D"color: #222222; font-size: small; font-family: Arial, Helve=
+tica, sans-serif; background-color: #f9fdf5;" role=3D"presentation" border=
+=3D"0" width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" align=3D"center">
+<tbody>
+<tr>
+<td>
+<table style=3D"background-color: #eafaff;" role=3D"presentation" border=3D=
+"0" width=3D"755" cellspacing=3D"0" cellpadding=3D"0" align=3D"center">
+<tbody>
+<tr>
+<td width=3D"33.333333333333336%">
+<table role=3D"presentation" border=3D"0" width=3D"100%" cellspacing=3D"0" =
+cellpadding=3D"0">
+<tbody>
+<tr>
+<td>
+<div align=3D"center">
+<div><img class=3D"CToWUd a6T" tabindex=3D"0" title=3D"Plant season Image" =
+src=3D"https://ci3.googleusercontent.com/meips/ADKq_NYSvRL2WZDgvE6Zpfbc7Ola=
+tEIeMaoFJ-Bzi8X3BeELpSW40rl5jiMWoDRt8IxE6CNPwTL-CZ2D1WKhfcImeQ13TSoMaA18mDb=
+vTbXy_KLBpZb26YSQQ0ImvQI5e-xC-9Clk5zhafFaSGadEtruKoDmebHbImGiiyGHjigUEWEt8G=
+z2IJWaMKM=3Ds0-d-e1-ft#https://62a3f620b9.imgdist.com/pub/bfra/fd6pykn1/u6w=
+/5vc/5z1/foto-pembuatan-nugget-1-64d84c79633ebc6a4c1c74c2.jpeg" alt=3D"Plan=
+t season Image" width=3D"201.333" height=3D"auto" data-bit=3D"iit" /></div>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+<td width=3D"66.66666666666667%">
+<table role=3D"presentation" border=3D"0" width=3D"100%" cellspacing=3D"0" =
+cellpadding=3D"0">
+<tbody>
+<tr>
+<td>
+<h3 style=3D"color: #003851; font-size: 24px; font-family: Bitter, Georgia,=
+ Times, 'Times New Roman', serif;"><span>Gerakan Lokal Olah Ragam<br />Pang=
+an Morowali utara</span></h3>
+</td>
+</tr>
+</tbody>
+</table>
+<table role=3D"presentation" border=3D"0" width=3D"100%" cellspacing=3D"0" =
+cellpadding=3D"0">
+<tbody>
+<tr>
+<td>
+<div style=3D"font-size: 14px; font-family: Bitter, Georgia, Times, 'Times =
+New Roman', serif;">
+<p>Program ini mengajarkan teknik pengolahan komoditas pertanian dan perika=
+nan untuk meningkatkan nilai tambah dan daya saing. Kegiatannya meliputi so=
+sialisasi, pelatihan produksi, dan pemasaran produk olahan ikan dan komodit=
+as pertanian. Peserta belajar pengolahan higienis, pengemasan menarik, dan =
+strategi pemasaran. Program ini juga mendukung ketahanan pangan serta membu=
+ka peluang usaha bagi nelayan, pembudidaya ikan, dan petani.</p>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<table style=3D"color: #222222; font-size: small; font-family: Arial, Helve=
+tica, sans-serif; background-color: #f9fdf5;" role=3D"presentation" border=
+=3D"0" width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" align=3D"center">
+<tbody>
+<tr>
+<td>
+<table style=3D"background-color: #eafaff;" role=3D"presentation" border=3D=
+"0" width=3D"755" cellspacing=3D"0" cellpadding=3D"0" align=3D"center">
+<tbody>
+<tr>
+<td width=3D"33.333333333333336%">
+<table role=3D"presentation" border=3D"0" width=3D"100%" cellspacing=3D"0" =
+cellpadding=3D"0">
+<tbody>
+<tr>
+<td>
+<div align=3D"center">
+<div><img class=3D"CToWUd a6T" tabindex=3D"0" title=3D"Plant season Image" =
+src=3D"https://ci3.googleusercontent.com/meips/ADKq_NaM25dtMjm_qGQicaTXVJ0M=
+-eH4r6p3jJxkyzDigPehgHNdHub3jhEq3A-AisIEAm5NZ_-oaKp8kkR3OLGGjgtJpoH81e7AQR5=
+lkOJ9lIozMvENflyKztl8adLF4I9VpMx8qJwh45LyqpI=3Ds0-d-e1-ft#https://62a3f620b=
+9.imgdist.com/pub/bfra/fd6pykn1/8rp/bpr/j8a/IMG-20230729-WA0013.jpg" alt=3D=
+"Plant season Image" width=3D"205.417" height=3D"auto" data-bit=3D"iit" /><=
+/div>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+<td width=3D"66.66666666666667%">
+<table role=3D"presentation" border=3D"0" width=3D"100%" cellspacing=3D"0" =
+cellpadding=3D"0">
+<tbody>
+<tr>
+<td>
+<h3 style=3D"color: #003851; font-size: 24px; font-family: Bitter, Georgia,=
+ Times, 'Times New Roman', serif;"><span>Tourism Rangers</span></h3>
+</td>
+</tr>
+</tbody>
+</table>
+<table role=3D"presentation" border=3D"0" width=3D"100%" cellspacing=3D"0" =
+cellpadding=3D"0">
+<tbody>
+<tr>
+<td>
+<div style=3D"font-size: 14px; font-family: Bitter, Georgia, Times, 'Times =
+New Roman', serif;">
+<p>Pelatihan dan pembentukan komunitas pengelola wisata desa yang profesion=
+al dan berdaya saing. Program ini bertujuan untuk membekali masyarakat deng=
+an keterampilan dasar dalam pengelolaan destinasi wisata, pelayanan wisataw=
+an, pemasaran digital, serta pelestarian budaya dan lingkungan. Melalui ser=
+angkaian pelatihan, simulasi, dan praktik langsung, peserta akan dipersiapk=
+an menjadi pemandu wisata yang kompeten serta pengelola destinasi yang inov=
+atif.</p>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<table style=3D"color: #222222; font-size: small; font-family: Arial, Helve=
+tica, sans-serif; background-color: #f9fdf5;" role=3D"presentation" border=
+=3D"0" width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" align=3D"center">
+<tbody>
+<tr>
+<td>
+<table style=3D"background-color: #d9f1f8;" role=3D"presentation" border=3D=
+"0" width=3D"755" cellspacing=3D"0" cellpadding=3D"0" align=3D"center">
+<tbody>
+<tr>
+<td width=3D"16.666666666666668%">
+<div style=3D"font-size: 1px;">=E2=80=8A</div>
+</td>
+<td width=3D"66.66666666666667%">
+<table role=3D"presentation" border=3D"0" width=3D"100%" cellspacing=3D"0" =
+cellpadding=3D"0">
+<tbody>
+<tr>
+<td>
+<h2 style=3D"color: #003851; font-size: 32px; font-family: Bitter, Georgia,=
+ Times, 'Times New Roman', serif;"><span>Terima kasih atas perhatian dan ke=
+sempatannya</span></h2>
+</td>
+</tr>
+</tbody>
+</table>
+<table role=3D"presentation" border=3D"0" width=3D"100%" cellspacing=3D"0" =
+cellpadding=3D"0">
+<tbody>
+<tr>
+<td>
+<div style=3D"color: #003851; font-size: 15px; font-family: Bitter, Georgia=
+, Times, 'Times New Roman', serif;">
+<p><strong>Kami berharap dapat bekerja sama dengan&nbsp;</strong>&nbsp;<str=
+ong>PT Arnott's Indonesia</strong><strong>&nbsp;dalam mendukung kegiatan so=
+sial dan pengembangan masyarakat.&nbsp;</strong></p>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+<td width=3D"16.666666666666668%">
+<div style=3D"font-size: 1px;">=E2=80=8A</div>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<table style=3D"color: #222222; font-size: small; font-family: Arial, Helve=
+tica, sans-serif; background-color: #f9fdf5;" role=3D"presentation" border=
+=3D"0" width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" align=3D"center">
+<tbody>
+<tr>
+<td>
+<table style=3D"background-color: #003851;" role=3D"presentation" border=3D=
+"0" width=3D"755" cellspacing=3D"0" cellpadding=3D"0" align=3D"center">
+<tbody>
+<tr>
+<td width=3D"100%">
+<table role=3D"presentation" border=3D"0" width=3D"100%" cellspacing=3D"0" =
+cellpadding=3D"0">
+<tbody>
+<tr>
+<td>
+<h1 style=3D"color: #d9f1f8; font-size: 26px; font-family: Bitter, Georgia,=
+ Times, 'Times New Roman', serif; font-weight: 500;"><span>Kolaborasi antar=
+a :</span></h1>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<table style=3D"color: #222222; font-size: small; font-family: Arial, Helve=
+tica, sans-serif; background-color: #f9fdf5;" role=3D"presentation" border=
+=3D"0" width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" align=3D"center">
+<tbody>
+<tr>
+<td>
+<table style=3D"background-color: #003851;" role=3D"presentation" border=3D=
+"0" width=3D"755" cellspacing=3D"0" cellpadding=3D"0" align=3D"center">
+<tbody>
+<tr>
+<td width=3D"33.333333333333336%">
+<table role=3D"presentation" border=3D"0" width=3D"100%" cellspacing=3D"0" =
+cellpadding=3D"0">
+<tbody>
+<tr>
+<td>
+<div align=3D"center">
+<div><img class=3D"CToWUd" title=3D"" src=3D"https://ci3.googleusercontent.=
+com/meips/ADKq_Nb3cqRwGMipN6Y2yhdP6T4vOy7wr2H2mQA5YgcaR6EqqsVLwkjBHRJUyrpP9=
+3ViYkNSuDyJB8Jsbg0iIfS6cEiLMtgMrkrhkYyn8G2h8AAP5yftAjwiON8NrLsaAH9Tvr8tuxRJ=
+kj0-zFK0LvAT-PKGe-my6w8WRkd7MQRz=3Ds0-d-e1-ft#https://d15k2d11r6t6rl.cloudf=
+ront.net/pub/bfra/fd6pykn1/gr5/mny/hg5/Group_9026__2_-removebg-preview.png"=
+ alt=3D"" width=3D"76" height=3D"auto" data-bit=3D"iit" /></div>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+<td width=3D"33.333333333333336%">
+<table role=3D"presentation" border=3D"0" width=3D"100%" cellspacing=3D"0" =
+cellpadding=3D"0">
+<tbody>
+<tr>
+<td>
+<div align=3D"center">
+<div><img class=3D"CToWUd" title=3D"" src=3D"https://ci3.googleusercontent.=
+com/meips/ADKq_NYBDvQwyWXO8oUNFhnTfKecUj3tIF-_c0Lvg2PhklWodeiH66DRP8KmoWTjd=
+J2yn8Yq59FmID2j3RLOdWIs_m85WTJsqAQAy29MJqZPndRs9OvNWl5j_twWXnBh9kS2ueABK0I0=
+ju2m_bCZIhUb9E6QhS99IDOBcFVB-Tfffw=3Ds0-d-e1-ft#https://d15k2d11r6t6rl.clou=
+dfront.net/pub/bfra/fd6pykn1/r70/vps/fiz/Untitled_design-removebg-preview.p=
+ng" alt=3D"" width=3D"120" height=3D"auto" data-bit=3D"iit" /></div>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+<td width=3D"33.333333333333336%">
+<table role=3D"presentation" border=3D"0" width=3D"100%" cellspacing=3D"0" =
+cellpadding=3D"0">
+<tbody>
+<tr>
+<td>
+<div align=3D"center">
+<div><img class=3D"CToWUd" title=3D"" src=3D"https://ci3.googleusercontent.=
+com/meips/ADKq_NbmrAouqj5d2yaNRBuhhFW84yEzQJNO-4qJl9Sqt9V3pYLskxSg17wrfz2FS=
+OShjrQIVaNCmw4T9O7oznW53LvhRAJ_Mc0lZ3TXY0aG56tKrfCd4J8ZsgRXhpLS4Su2RKLmGffd=
+s220Ner25bhnOyqnIipp_Q=3Ds0-d-e1-ft#https://d15k2d11r6t6rl.cloudfront.net/p=
+ub/bfra/fd6pykn1/3ke/rh1/80k/images-removebg-preview.png" alt=3D"" width=3D=
+"101" height=3D"auto" data-bit=3D"iit" /></div>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<table style=3D"color: #222222; font-size: small; font-family: Arial, Helve=
+tica, sans-serif; background-color: #f9fdf5;" role=3D"presentation" border=
+=3D"0" width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" align=3D"center">
+<tbody>
+<tr>
+<td>
+<table style=3D"background-color: #003851;" role=3D"presentation" border=3D=
+"0" width=3D"755" cellspacing=3D"0" cellpadding=3D"0" align=3D"center">
+<tbody>
+<tr>
+<td width=3D"100%">
+<table role=3D"presentation" border=3D"0" width=3D"100%" cellspacing=3D"0" =
+cellpadding=3D"10">
+<tbody>
+<tr>
+<td>
+<div align=3D"center">
+<table role=3D"presentation" border=3D"0" width=3D"144px" cellspacing=3D"0"=
+ cellpadding=3D"0">
+<tbody>
+<tr>
+<td><a style=3D"color: #1155cc;" href=3D"https://www.instagram.com/saba.mor=
+tara?igsh=3DNGJ1dWlpenJrM2J3" target=3D"_blank" rel=3D"noopener" data-safer=
+edirecturl=3D"https://www.google.com/url?q=3Dhttps://www.instagram.com/saba=
+=2Emortara?igsh%3DNGJ1dWlpenJrM2J3&amp;source=3Dgmail&amp;ust=3D17643374181=
+53000&amp;usg=3DAOvVaw02tHWrxV1T5JnzlfourzN0"><img class=3D"CToWUd" title=
+=3D"instagram" src=3D"https://ci3.googleusercontent.com/meips/ADKq_NY0mtjuJ=
+0KzbBGQ0h2wxemv8ZXHFY0XezeVIEEe7ZDRhLCY-0COOn4b15DNW_srnwtRW-K0K9en99V5Sx14=
+CTmiXZF9_YlFaA6DC5qE0JQRxngUWEueLeOfczNAVY6TQ7W1P2FcAbK15iTcmHddgDhpVJkQdKZ=
+A7Hattts6xurv8cE9=3Ds0-d-e1-ft#https://app-rsrc.getbee.io/public/resources/=
+social-networks-icon-sets/t-outline-circle-white/instagram@2x.png" alt=3D"I=
+nstagram" width=3D"32" height=3D"auto" data-bit=3D"iit" /></a></td>
+<td><a style=3D"color: #1155cc;" href=3D"mailto:kknmorowaliutara@gmail.com"=
+ target=3D"_blank" rel=3D"noopener"><img class=3D"CToWUd" title=3D"E-Mail" =
+src=3D"https://ci3.googleusercontent.com/meips/ADKq_NbkRiwcxmam_kTO_Z5ajJIo=
+ice1hL5dgeJ2jsF_RjsWmXrNTklaYVKCqtmn3CPMsbF-UuG20CQeVPWBkNmvazh5LRwZ7Db2ySj=
+bl9WDxJKI5wC6kcx0H8-EV3IvMkhGWUg1xo71Vf1lMqhg2Hiaw_nklP3id3Ef8un7ZjNebw=3Ds=
+0-d-e1-ft#https://app-rsrc.getbee.io/public/resources/social-networks-icon-=
+sets/t-outline-circle-white/mail@2x.png" alt=3D"E-Mail" width=3D"32" height=
+=3D"auto" data-bit=3D"iit" /></a></td>
+<td><a style=3D"color: #1155cc;" href=3D"https://www.linkedin.com/in/kkn-mo=
+rowali-utara-ab7bb5351/" target=3D"_blank" rel=3D"noopener" data-saferedire=
+cturl=3D"https://www.google.com/url?q=3Dhttps://www.linkedin.com/in/kkn-mor=
+owali-utara-ab7bb5351/&amp;source=3Dgmail&amp;ust=3D1764337418154000&amp;us=
+g=3DAOvVaw0YfXYgrM0mGUoI4r-O8n6Q"><img class=3D"CToWUd" title=3D"LinkedIn" =
+src=3D"https://ci3.googleusercontent.com/meips/ADKq_NbyhKtLLSczT6y2fddOq4J9=
+CIZy5-iLm2CWo9v_nfgIHdlG4nIndEJkOhxWt1Az_Zu0WSITOOzYLJKHbaZoLH9Lyo0g30kWrE-=
+U0EYTD9UmwdJ-ESu91yl0JIcsCVs1hVw5Z_I3C0hmse5GbJsy6r0QDNlXwqR3xxdb0NIvi7B37X=
+I=3Ds0-d-e1-ft#https://app-rsrc.getbee.io/public/resources/social-networks-=
+icon-sets/t-outline-circle-white/linkedin@2x.png" alt=3D"LinkedIn" width=3D=
+"32" height=3D"auto" data-bit=3D"iit" /></a></td>
+<td><a style=3D"color: #1155cc;" href=3D"https://wa.me/628882038727" target=
+=3D"_blank" rel=3D"noopener" data-saferedirecturl=3D"https://www.google.com=
+/url?q=3Dhttps://wa.me/628882038727&amp;source=3Dgmail&amp;ust=3D1764337418=
+154000&amp;usg=3DAOvVaw0mX7dTOo2hiigv_Z_mRl4q"><img class=3D"CToWUd" title=
+=3D"WhatsApp" src=3D"https://ci3.googleusercontent.com/meips/ADKq_NbvhEIKHe=
+Tvb7ePj7C_u2Av9gxraFsFMfniI72pXBt8SJKRTF4NL7X8Z69jZrueK13Bol6GF4XfQsAJO9GLw=
+iEq4Uvuce81T05GAJN1lOQ2GwMyD3i52tC5IP3cntUsuifhWxsM9iQ-KDb2n2NrTaR3alE1GyCd=
+739b0fKpIZ1g5GI=3Ds0-d-e1-ft#https://app-rsrc.getbee.io/public/resources/so=
+cial-networks-icon-sets/t-outline-circle-white/whatsapp@2x.png" alt=3D"What=
+sApp Jati" width=3D"32" height=3D"auto" data-bit=3D"iit" /></a></td>
+</tr>
+</tbody>
+</table>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+<table role=3D"presentation" border=3D"0" width=3D"100%" cellspacing=3D"0" =
+cellpadding=3D"0">
+<tbody>
+<tr>
+<td>
+<div style=3D"color: #d0d0d0; font-size: 12px; font-family: Arial, 'Helveti=
+ca Neue', Helvetica, sans-serif;">
+<p>Bulaksumur, Caturtunggal, Kec. Depok, Kabupaten Sleman, Daerah Istimewa =
+Yogyakarta 55281</p>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+
+</body></html>
+
+--=_4b9ccb0fe3c5c2b0a8b44d7655192fb3--
